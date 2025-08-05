@@ -1,0 +1,8 @@
+{
+  "device": "Sennheiser HD 650",
+  "graphic_eq": [-2.1, -1.4, 0.0, 1.3, 2.0, 0.8, -0.6, -1.2, -1.8, -2.3],
+  "parametric_eq": [
+    { "type": "peaking", "freq": 105, "gain": 5.1, "q": 0.7 },
+    { "type": "low_shelf", "freq": 65, "gain": 3.2, "q": 0.9 }
+  ]
+}
